@@ -4,7 +4,7 @@ Télécharger [Xampp](https://www.apachefriends.org/fr/index.html).
 L'installer : attention, problèmes de comptabilité avec Skype.
 
 créer un dossier projet ou manage_language ou ce que vous voulez dans C:\xampp\htdocs
-copier le contenu de ce repository à l'intérieur.
+copier le contenu de ce repository à l'intérieur. Pour le télécharger, bouton vert dans l'onglet code de ce site, download zip. Dézipper, couper (ou coupier) - coller.
 
 Lancer Xampp, Start sur Apache et Mysql. Puis, admin sur Mysql.
 
