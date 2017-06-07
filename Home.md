@@ -27,12 +27,12 @@ Pour les utilisateurs linux, il y a un bug qui empêche la visualisation des vue
 
 ------------
 
-Pour les utilisateurs mac, Xampp fonctionne très bien également sauf si vous prenez la toute dernière version. Il existe le logiciel Mamp, gratuit également. Coupler les deux permet parfois de faire une pause sur l'un et de reprendre sur l'autre lors du développement.
+Pour les utilisateurs mac, Xampp fonctionne très bien également sauf si vous prenez la toute dernière version. Il existe le logiciel Mamp, gratuit également. Coupler les deux permet parfois de faire une pause sur l'un et de reprendre sur l'autre lors du développement. Pour Mamp, je crois qu'il y a un mot de passe par défaut sur la base de donnée, voir paragraphe sur windows ci-dessous.
 
 ------------
 
 Pour les utilisateurs windows, j'ai testé ce projet sur windows Vista et windows 7. Il n'y a pas d'erreurs.
 Côté logiciel, j'ai l'avant-dernière version de Xammp également. Pour compléter, il existe sur windows un logiciel du même type qui marche très bien : Ampps. Il permet notamment de faire des noms de domaines fictifs (ex: manage-language.dev).
-Seule différence : un mot de passe est spécifié par défaut dans l'installation de mysql (celui-ci est mysql), il faudra modifier tous les fichiers de connexion à la base de donnée. Ceux-ci sont situés dans les dossiers include, et concerne également d'autres fichiers tels que l'index (index.php), changer (changer.php) ou ajoutbdd (ajoutbdd.php). - je ne les ai peut-être pas tous cité.
+Seule différence : un mot de passe est spécifié par défaut dans l'installation de mysql (celui-ci est mysql), il faudra modifier tous les fichiers de connexion à la base de donnée. Ceux-ci sont situés dans les dossiers include, et cela concerne également d'autres fichiers tels que l'index (index.php), changer (changer.php) ou ajoutbdd (ajoutbdd.php). - je ne les ai peut-être pas tous cité.
 
 Mise à jour mercredi 7 juin après-midi.
