@@ -39,3 +39,7 @@ Seule différence : un mot de passe est spécifié par défaut dans l'installati
 ------------
 
 Mis à jour mercredi 7 juin après-midi.
+
+------------
+
+Dernier rajout : sur Windows 8, la version de xampp qui marche du premier coup est celle qui comporte php 5.
