@@ -10,6 +10,7 @@ Lancer Xampp, Start sur Apache et Mysql. Puis, admin sur Mysql.
 
 Onglet importer, parcourir et choisir le fichier __BDD1.sql --> EXECUTER.
 Cela crée la première base de donnée.
+Refaire la même manipulation.
 Onglet importer, parcourir et choisir le fichier __BDD2.sql --> EXECUTER.
 Cela crée la base de donnée de switch.
 
